@@ -309,3 +309,16 @@ All `/api/*` routes except `/api/health`, `/api/auth/register`, `/api/auth/login
 - Nearby facilities use the public OpenStreetMap Overpass API when reachable; otherwise the configured fallback contacts are used.
 - Map tiles load from OpenStreetMap and need internet access.
 - The database is SQLite, suitable for a single-server demo, not for multi-instance production use.
+## 🌐 Live Demo
+
+**Project Name:** Sentinel AI – Public Safety and Emergency Detection System
+
+**Live Website:** https://sentinel-ai-public-safety.onrender.com
+
+**GitHub Repository:** https://github.com/sathvikareddygurrala-3/sentinel-ai-public-safety
+
+### 🚀 Deployment
+The application is deployed using Render.
+
+### ⚠️ Disclaimer
+This is a demonstration platform. Emergency detections and notifications are simulated and should not be used as a replacement for real emergency services.
