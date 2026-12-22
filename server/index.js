@@ -1394,7 +1394,7 @@ retentionTimer.unref?.();
 const initialCleanup = setTimeout(retentionCleanup, 45000);
 initialCleanup.unref?.();
 
-server.listen(PORT, '127.0.0.1', () => {
+server.listen(PORT, '0.0.0.0', () => {
   console.log(`\nSentinel AI server running at http://127.0.0.1:${PORT}`);
   console.log(`  Database: ${DB_PATH}`);
   console.log(`  Mode: rule-based AI fallback · simulated test notifications · JWT ${JWT_SECRET === 'sentinel-ai-development-secret-change-me' ? '(development default — set JWT_SECRET in production)' : '(from environment)'}`);
